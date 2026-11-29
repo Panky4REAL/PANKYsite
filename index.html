@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>潘柯宇 Panky | 前 web3.pro COO · AI 商业探索者</title>
+  <meta name="description" content="潘柯宇（Panky）个人主页。前 web3.pro 首席运营官（COO）、前币小白市场部主管，操盘过 30,000+ 真实用户增长活动，现专注 AI 商业化与超级个体实践。">
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- beUI ScrollProgressBar: 顶部弹簧平滑阅读进度细线 -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- 顶部悬浮胶囊导航栏 (beUI Glass Pill + SharedLayoutBg 滑动胶囊指示器) -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner glass-pill">
+      <a href="#hero" class="brand-mark" data-scroll-to="#hero">
+        <span class="brand-monogram" aria-hidden="true">P</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">潘柯宇</span>
+          <span class="brand-en">PANKY</span>
+        </span>
+      </a>
+
+      <nav class="nav-pill-group" id="navMenu" aria-label="主导航">
+        <span class="nav-shared-pill" id="navSharedPill" aria-hidden="true"></span>
+        <a href="#hero" class="nav-item active" data-scroll-to="#hero" data-i18n="nav.home">首页</a>
+        <a href="#about" class="nav-item" data-scroll-to="#about" data-i18n="nav.about">关于我</a>
+        <a href="#capabilities" class="nav-item" data-scroll-to="#capabilities" data-i18n="nav.capabilities">在做什么</a>
+        <a href="#ventures" class="nav-item" data-scroll-to="#ventures" data-i18n="nav.ventures">代表战绩</a>
+        <a href="#experience" class="nav-item" data-scroll-to="#experience" data-i18n="nav.experience">人生轨迹</a>
+        <a href="#contact" class="nav-item" data-scroll-to="#contact" data-i18n="nav.contact">聊一聊</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="status-chip" data-scroll-to="#contact" data-i18n-title="header.statusTitle" title="正在探索 AI 商业化，随时欢迎交流">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="header.status">正在折腾 AI · 欢迎约聊</span>
+        </a>
+
+        <!-- beUI 语言分段胶囊切换 (中 / EN) -->
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言切换">
+          <span class="lang-active-pill" id="langActivePill" aria-hidden="true"></span>
+          <button type="button" class="lang-opt active" data-lang="zh" aria-pressed="true">中</button>
+          <button type="button" class="lang-opt" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- beUI ThemeToggle: 支持 View Transition 圆形模糊扩散切换 -->
+        <button id="themeToggle" class="icon-pill-btn press" type="button" data-i18n-aria="header.themeAria" data-i18n-title="header.themeTitle" aria-label="切换浅色或深色模式" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button id="menuToggle" class="icon-pill-btn menu-toggle press" type="button" aria-label="展开导航菜单" aria-expanded="false">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"></line>
+            <line x1="4" y1="16" x2="20" y2="16"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         1. HERO: 松弛有分量的主理人首屏
+         ===================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-backdrop grid-noise mask-radial-fade" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-teal" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient-warm" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker-pill scroll-reveal" data-delay="0">
+            <span class="status-dot sm" aria-hidden="true"></span>
+            <span class="kicker-eyebrow beui-text-shimmer">EX-WEB3 COO · GROWTH MAKER · AI BUILDER</span>
+          </div>
+
+          <h1 class="hero-display scroll-reveal" data-delay="0.06" data-i18n-html="hero.title">
+            你好，我是潘柯宇 <span class="hero-en-name">Panky</span>
+          </h1>
+
+          <p class="hero-lead scroll-reveal" data-delay="0.12" data-i18n-html="hero.lead">
+            前 <span class="text-emphasis">web3.pro COO</span>、前币小白市场主管。打过几场漂亮的增长硬仗，如今卸下头衔，在 AI 世界里轻装造浪。
+          </p>
+
+          <p class="hero-summary scroll-reveal" data-delay="0.18" data-i18n="hero.summary">
+            从城乡规划跨界闯进 Web3，一路从一线运营做到市场负责人再到机构 COO——独立策划过 30,000+ 真实用户参与的空投活动，也给数不清的项目写过全案、跑遍过各大线下峰会。经历过结婚成家的温暖，也交过投资市场的真金白银学费，现在正专注用 AI 把过往的增长与操盘经验变成好玩、有用的数字产品与生意。
+          </p>
+
+          <div class="hero-cta-row scroll-reveal" data-delay="0.24">
+            <!-- beUI ExpandingArrowButton + Magnetic + ClickBurst -->
+            <div class="magnetic-wrap click-burst" data-strength="0.26">
+              <a href="#contact" class="expanding-arrow-btn" data-scroll-to="#contact">
+                <span class="expanding-capsule" aria-hidden="true">
+                  <span class="capsule-idle-icon">
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron">
+                      <circle cx="4" cy="4" r="2" fill="currentColor"></circle>
+                      <circle cx="10" cy="9" r="2" fill="currentColor"></circle>
+                      <circle cx="16" cy="14" r="2" fill="currentColor"></circle>
+                      <circle cx="10" cy="19" r="2" fill="currentColor"></circle>
+                      <circle cx="4" cy="24" r="2" fill="currentColor"></circle>
+                    </svg>
+                  </span>
+                  <span class="capsule-trail-icons">
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron" style="--trail-i:0"><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="10" cy="19" r="2" fill="currentColor"/><circle cx="4" cy="24" r="2" fill="currentColor"/></svg>
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron" style="--trail-i:1"><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="10" cy="19" r="2" fill="currentColor"/><circle cx="4" cy="24" r="2" fill="currentColor"/></svg>
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron" style="--trail-i:2"><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="10" cy="19" r="2" fill="currentColor"/><circle cx="4" cy="24" r="2" fill="currentColor"/></svg>
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron" style="--trail-i:3"><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="10" cy="19" r="2" fill="currentColor"/><circle cx="4" cy="24" r="2" fill="currentColor"/></svg>
+                    <svg viewBox="0 0 20 28" fill="none" class="dotted-chevron" style="--trail-i:4"><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="10" cy="9" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="10" cy="19" r="2" fill="currentColor"/><circle cx="4" cy="24" r="2" fill="currentColor"/></svg>
+                  </span>
+                </span>
+                <span class="expanding-label" data-i18n="hero.ctaPrimary">找我聊聊</span>
+              </a>
+            </div>
+
+            <!-- beUI MetallicButton + Magnetic -->
+            <div class="magnetic-wrap" data-strength="0.2">
+              <a href="#ventures" class="metallic-btn press" data-scroll-to="#ventures">
+                <span class="metallic-rim" aria-hidden="true"></span>
+                <span class="metallic-shimmer" aria-hidden="true"></span>
+                <span class="metallic-core" aria-hidden="true"></span>
+                <span class="metallic-bevel" aria-hidden="true"></span>
+                <span class="metallic-content">
+                  <span data-i18n="hero.ctaSecondary">看看过往战绩</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon-sm" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-credentials scroll-reveal" data-delay="0.3">
+            <div class="cred-item">
+              <span class="cred-label">PREVIOUSLY</span>
+              <span class="cred-val" data-i18n="hero.cred1">web3.pro 首席运营官 (COO)</span>
+            </div>
+            <span class="cred-divider" aria-hidden="true"></span>
+            <div class="cred-item">
+              <span class="cred-label">GROWTH HIGHLIGHT</span>
+              <span class="cred-val" data-i18n="hero.cred2">单场活动 30,000+ 真实用户</span>
+            </div>
+            <span class="cred-divider" aria-hidden="true"></span>
+            <div class="cred-item">
+              <span class="cred-label">NOW BUILDING</span>
+              <span class="cred-val" data-i18n="hero.cred3">AI 超级个体与自动化商业</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：主理人动态名片卡 (beUI Concentric Card + 3D TiltCard) -->
+        <div class="hero-monolith-col scroll-reveal" data-delay="0.16">
+          <div class="concentric-frame tilt-card" data-tilt-max="10">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="dossier-card">
+              <div class="dossier-top">
+                <div class="dossier-crest" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="32" cy="32" r="24" stroke-opacity="0.22"></circle>
+                    <path d="M20 38c4-12 20-12 24 0" stroke-linecap="round"></path>
+                    <circle cx="24" cy="26" r="2.5" fill="currentColor"></circle>
+                    <circle cx="40" cy="26" r="2.5" fill="currentColor"></circle>
+                    <path d="M32 8v6M32 50v6M8 32h6M50 32h6" stroke-opacity="0.35" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <span class="dossier-serial">CHENGDU · ONLINE</span>
+              </div>
+
+              <div class="dossier-identity">
+                <div class="dossier-title-row">
+                  <h2 data-i18n="card.name">潘柯宇 · Panky</h2>
+                  <span class="verified-pill">COO → AI</span>
+                </div>
+                <p class="dossier-role" data-i18n="card.role">增长操盘手 · 独立探索者 · 长期主义玩家</p>
+              </div>
+
+              <div class="dossier-ledger">
+                <div class="ledger-row">
+                  <span class="ledger-key" data-i18n="card.k1">常驻坐标</span>
+                  <span class="ledger-val" data-i18n="card.v1">成都 · 全球远程随时连线</span>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-key" data-i18n="card.k2">成名一役</span>
+                  <span class="ledger-val mono-nums" data-i18n="card.v2">30,000+ 真实用户空投破圈</span>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-key" data-i18n="card.k3">职场高点</span>
+                  <span class="ledger-val" data-i18n="card.v3">币小白市场主管 → web3.pro COO</span>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-key" data-i18n="card.k4">当前状态</span>
+                  <span class="ledger-val highlight-accent" data-i18n="card.v4">Gap 充电中 · All-in AI 搞钱与创造</span>
+                </div>
+              </div>
+
+              <div class="dossier-footer">
+                <span class="pill-tag" data-i18n="card.t1">活动与增长老炮</span>
+                <span class="pill-tag" data-i18n="card.t2">全案运营顾问</span>
+                <span class="pill-tag" data-i18n="card.t3">AI 玩家</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 向下平滑滚动引导 (beUI ScrollTo) -->
+      <button type="button" class="scroll-cue press" data-scroll-to="#about" aria-label="平滑滚动至关于我">
+        <span class="scroll-cue-text">SCROLL DOWN</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <!-- =====================================================================
+         beUI Marquee: 边缘渐隐无限跑马灯 (悬停暂停)
+         ===================================================================== -->
+    <div class="marquee-band" aria-label="核心标签">
+      <div class="beui-marquee" style="--gap: 2.5rem;">
+        <div class="marquee-track">
+          <span class="marquee-item">WEB3 GROWTH &amp; CAMPAIGNS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">30,000+ REAL USERS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">FORMER COO @ WEB3.PRO</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">OFFLINE SUMMITS &amp; EVENTS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">AI WORKFLOWS &amp; INDIE STUDIO</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">CHENGDU LIFE</span>
+          <span class="marquee-sep">✦</span>
+        </div>
+        <div class="marquee-track" aria-hidden="true">
+          <span class="marquee-item">WEB3 GROWTH &amp; CAMPAIGNS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">30,000+ REAL USERS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">FORMER COO @ WEB3.PRO</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">OFFLINE SUMMITS &amp; EVENTS</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">AI WORKFLOWS &amp; INDIE STUDIO</span>
+          <span class="marquee-sep">✦</span>
+          <span class="marquee-item">CHENGDU LIFE</span>
+          <span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         2. ABOUT: 关于我 (beUI NumberTicker + Concentric Cards)
+         ===================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <span class="section-eyebrow">01 / ABOUT PANKY</span>
+          <h2 class="section-title" data-i18n="about.title">一个不按常理出牌的跨界实干派</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">既有带团队打大仗、管全盘的底气，也保持随时归零重新出发的松弛感。</p>
+        </div>
+
+        <div class="thesis-grid">
+          <div class="thesis-narrative scroll-reveal" data-delay="0.06">
+            <blockquote class="thesis-quote" data-i18n="about.quote">
+              “规划专业教会我看全局结构，Web3 教会我怎么在喧嚣里拿到真实增长，而交完市场周期的学费后，AI 让我找到了更踏实也更自由的活法。”
+            </blockquote>
+
+            <p class="prose-p" data-i18n-html="about.p1">
+              我叫潘柯宇（Panky）。早年学的是<strong>人文地理与城乡规划</strong>，毕业画过半年规划图，也认真备战过一年考研。虽然考研没上岸，但那次转弯反而把我推向了节奏更快的加密与互联网世界。
+            </p>
+
+            <p class="prose-p" data-i18n-html="about.p2">
+              2022 年加入<strong>币小白</strong>后，我在运营岗策划的一场项目空投直接吸引了 <strong>30,000+ 真实用户</strong>参与，也因此被市场部老大看中调去搞线上线下大活动，第二年顺理成章带起了整个市场部；2024 年去到 <strong>web3.pro 担任 COO</strong>，给数不清的代运营项目操刀增长方案，飞遍各地参加线下峰会，把一线执行和全局统筹都摸了个透。
+            </p>
+
+            <p class="prose-p" data-i18n-html="about.p3">
+              2025 年我给自己放了个长假，完成了<strong>结婚成家</strong>的人生大事，也在这一年的二级市场投资里把攒下的积蓄狠狠交了一笔学费。亏钱虽然肉疼，但让人无比清醒——比起赌行情起伏，我更擅长也更享受<strong>用 AI 踏踏实实做出有价值的工具、内容和现金流生意</strong>。
+            </p>
+
+            <!-- beUI NumberTicker: 滚轮式数字翻转指标卡 -->
+            <div class="metrics-strip">
+              <div class="metric-box">
+                <div class="metric-value">
+                  <span class="number-ticker" data-value="30000" data-suffix-zh="+" data-suffix-en="+" data-suffix="+">30,000+</span>
+                </div>
+                <span class="metric-caption" data-i18n="about.m1">单场空投真实参与用户</span>
+              </div>
+              <div class="metric-box">
+                <div class="metric-value">
+                  <span class="number-ticker" data-value="6" data-suffix-zh=" 年" data-suffix-en=" yrs" data-suffix=" 年">6 年</span>
+                </div>
+                <span class="metric-caption" data-i18n="about.m2">跨行业实战与折腾阅历</span>
+              </div>
+              <div class="metric-box">
+                <div class="metric-value">
+                  <span class="number-ticker" data-value="3" data-suffix-zh=" 段跳" data-suffix-en=" leaps" data-suffix=" 段跳">3 段跳</span>
+                </div>
+                <span class="metric-caption" data-i18n="about.m3">规划师 → Web3 COO → AI 玩家</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="thesis-pillars">
+            <article class="concentric-card scroll-reveal" data-delay="0.1">
+              <div class="concentric-inner">
+                <div class="pillar-head">
+                  <span class="pillar-icon accent-teal" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                  </span>
+                  <span class="pillar-index">STRENGTH 01</span>
+                </div>
+                <h3 data-i18n="about.s1t">懂人性、拿真结果的增长策划</h3>
+                <p data-i18n="about.s1d">不喜欢自嗨式刷数据。不管是早期拉新裂变、激励任务设计，还是几百上千人的线下峰会沙龙，核心都是算清楚转化漏斗，让真实用户愿意来、留得住。</p>
+              </div>
+            </article>
+
+            <article class="concentric-card scroll-reveal" data-delay="0.16">
+              <div class="concentric-inner">
+                <div class="pillar-head">
+                  <span class="pillar-icon accent-emerald" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                  </span>
+                  <span class="pillar-index">STRENGTH 02</span>
+                </div>
+                <h3 data-i18n="about.s2t">前 COO 视角的全盘统筹力</h3>
+                <p data-i18n="about.s2d">给几十上百个不同底子的项目开过运营药方。一眼能看穿项目卡在产品定位、内容节奏还是渠道资源，帮你少踩坑、把好钢花在刀刃上。</p>
+              </div>
+            </article>
+
+            <article class="concentric-card scroll-reveal" data-delay="0.22">
+              <div class="concentric-inner">
+                <div class="pillar-head">
+                  <span class="pillar-icon accent-amber" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+                  </span>
+                  <span class="pillar-index">STRENGTH 03</span>
+                </div>
+                <h3 data-i18n="about.s3t">用 AI 把一个人活成一支队伍</h3>
+                <p data-i18n="about.s3d">正在深度研究 AI Agent 工作流、自动化内容生产与轻量化工具开发——把以前需要一整个市场运营部门干的活，浓缩成高效可复用的智能系统。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. CAPABILITIES: 现在能一起做什么 (beUI Morphing Pill Tabs)
+         ===================================================================== -->
+    <section class="section section-alt" id="capabilities">
+      <div class="container">
+        <div class="section-head section-head-split scroll-reveal">
+          <div>
+            <span class="section-eyebrow">02 / WHAT I DO</span>
+            <h2 class="section-title" data-i18n="cap.title">现在能一起玩点什么？</h2>
+          </div>
+
+          <div class="morphing-tabs" id="capabilityTabs" role="tablist" aria-label="合作方向筛选">
+            <span class="tab-shared-pill" id="tabSharedPill" aria-hidden="true"></span>
+            <button type="button" role="tab" class="tab-pill active" aria-selected="true" data-filter="all" data-i18n="cap.tabAll">全部方向</button>
+            <button type="button" role="tab" class="tab-pill" aria-selected="false" data-filter="ai" data-i18n="cap.tabAi">AI 提效与变现</button>
+            <button type="button" role="tab" class="tab-pill" aria-selected="false" data-filter="growth" data-i18n="cap.tabGrowth">增长与活动</button>
+            <button type="button" role="tab" class="tab-pill" aria-selected="false" data-filter="ops" data-i18n="cap.tabOps">运营顾问陪跑</button>
+          </div>
+        </div>
+
+        <div class="capability-grid" id="capabilityGrid">
+          <article class="concentric-card cap-item scroll-reveal" data-category="ai">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">AI WORKFLOW</span>
+                <span class="cap-num">01</span>
+              </div>
+              <h3 data-i18n="cap.c1t">AI 自动化工作流搭建</h3>
+              <p data-i18n="cap.c1d">帮你把重复枯燥的选题调研、多平台内容改写排版、信息抓取整理做成顺手的 AI 自动流水线，省下人力去干更重要的事。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c1p1">Agent 工作流</span>
+                <span data-i18n="cap.c1p2">内容自动化</span>
+                <span data-i18n="cap.c1p3">团队降本增效</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-card cap-item scroll-reveal" data-category="ai">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">AI INDIE BUILD</span>
+                <span class="cap-num">02</span>
+              </div>
+              <h3 data-i18n="cap.c2t">AI 小产品共创与商业化探索</h3>
+              <p data-i18n="cap.c2d">如果你有好玩的行业痛点或变现点子，我们可以一起用 AI 快速搓出原型（Vibe Coding）并跑通从流量获取到付费转化的闭环。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c2p1">MVP 快速验证</span>
+                <span data-i18n="cap.c2p2">AI 商业变现</span>
+                <span data-i18n="cap.c2p3">超级个体共创</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-card cap-item scroll-reveal" data-category="growth">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">USER GROWTH</span>
+                <span class="cap-num">03</span>
+              </div>
+              <h3 data-i18n="cap.c3t">冷启动破局与裂变活动策划</h3>
+              <p data-i18n="cap.c3d">复用“单场吸引 3w+ 真实用户”的实战经验，为早期产品设计有传播欲、防羊毛党掏空的增长任务、激励机制与推广节奏。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c3p1">0 到 1 冷启动</span>
+                <span data-i18n="cap.c3p2">空投/激励设计</span>
+                <span data-i18n="cap.c3p3">真实用户增长</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-card cap-item scroll-reveal" data-category="growth">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">EVENTS &amp; PR</span>
+                <span class="cap-num">04</span>
+              </div>
+              <h3 data-i18n="cap.c4t">线上造势与线下活动全案</h3>
+              <p data-i18n="cap.c4d">从线上话题联名、KOL 传播矩阵，到线下行业沙龙、周边酒会（Side Event）与大型展台策划执行，把品牌场子热热闹闹搭起来。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c4p1">整合营销战役</span>
+                <span data-i18n="cap.c4p2">线下峰会沙龙</span>
+                <span data-i18n="cap.c4p3">品牌声量破圈</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-card cap-item scroll-reveal" data-category="ops">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">COO SPAR</span>
+                <span class="cap-num">05</span>
+              </div>
+              <h3 data-i18n="cap.c5t">项目全案运营方案与外部陪跑</h3>
+              <p data-i18n="cap.c5d">不招全职高管也能拥有一位随叫随到的外部 COO 参谋：帮你梳理业务主线、制定季度运营排期、带教初创运营与市场小伙伴。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c5p1">全案运营诊断</span>
+                <span data-i18n="cap.c5p2">GTM 路线图</span>
+                <span data-i18n="cap.c5p3">市场团队带教</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-card cap-item scroll-reveal" data-category="ops">
+            <div class="concentric-inner">
+              <div class="cap-meta">
+                <span class="cap-badge">NETWORK &amp; BD</span>
+                <span class="cap-num">06</span>
+              </div>
+              <h3 data-i18n="cap.c6t">圈层资源建联与商业避坑交流</h3>
+              <p data-i18n="cap.c6d">沉淀了多年行业峰会与代运营攒下的靠谱人脉网，也很乐意用自己真金白银踩过的坑，陪你在做重大投入前做一次冷静推演。</p>
+              <div class="cap-pills">
+                <span data-i18n="cap.c6p1">生态资源撮合</span>
+                <span data-i18n="cap.c6p2">预算 ROI 把关</span>
+                <span data-i18n="cap.c6p3">真诚避坑对谈</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. VENTURES: 代表战绩 (beUI 3D TiltCard)
+         ===================================================================== -->
+    <section class="section" id="ventures">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <span class="section-eyebrow">03 / HIGHLIGHTS</span>
+          <h2 class="section-title" data-i18n="ventures.title">几段拿得出手的实战经历</h2>
+          <p class="section-subtitle" data-i18n="ventures.subtitle">从单点打穿的数据爆发，到多盘并行的机构管理，再到如今的独立出发。</p>
+        </div>
+
+        <div class="ventures-grid">
+          <article class="concentric-frame tilt-card venture-card scroll-reveal" data-tilt-max="8" data-delay="0.04">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="venture-inner">
+              <div class="venture-visual visual-coo">
+                <div class="visual-grid-lines" aria-hidden="true"></div>
+                <span class="venture-era-pill" data-i18n="ventures.v1era">2024 · COO 统盘期</span>
+                <div class="visual-metric">
+                  <span class="vm-label">ROLE</span>
+                  <span class="vm-val">web3.pro · COO</span>
+                </div>
+              </div>
+              <div class="venture-body">
+                <div class="venture-kicker" data-i18n="ventures.v1k">机构级代运营与峰会外交</div>
+                <h3 data-i18n="ventures.v1t">统筹众多项目全案运营方案，高频活跃于一线峰会</h3>
+                <p data-i18n="ventures.v1d">
+                  担任 web3.pro 首席运营官期间，为涵盖不同赛道的大量代运营项目量身定制冷启动与日常增长方案；同时密集参与国内外各类线下大会与圆桌交流，积累了丰富的跨文化项目操盘手感与一手行业视野。
+                </p>
+                <div class="venture-outcomes">
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v1o1n">多盘并行</span>
+                    <span class="oc-txt" data-i18n="ventures.v1o1t">全案代运营体系打磨</span>
+                  </div>
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v1o2n">线下峰会</span>
+                    <span class="oc-txt" data-i18n="ventures.v1o2t">一线圈层深度连接</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-frame tilt-card venture-card scroll-reveal" data-tilt-max="8" data-delay="0.12">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="venture-inner">
+              <div class="venture-visual visual-growth">
+                <div class="visual-grid-lines" aria-hidden="true"></div>
+                <span class="venture-era-pill" data-i18n="ventures.v2era">2022 – 2023 · 快速晋升</span>
+                <div class="visual-metric">
+                  <span class="vm-label">REAL USERS</span>
+                  <span class="vm-val mono-nums">30,000+</span>
+                </div>
+              </div>
+              <div class="venture-body">
+                <div class="venture-kicker" data-i18n="ventures.v2k">币小白 · 早期成员晋升市场部主管</div>
+                <h3 data-i18n="ventures.v2t">单场空投引爆 3w+ 真实用户，一年内接棒执掌市场部</h3>
+                <p data-i18n="ventures.v2d">
+                  早期进入币小白运营部门，独立策划的项目空投活动一举吸引超 3 万真实用户参与；凭借这场硬仗被市场部老大相中转入市场体系，全面操刀线上线下活动策划执行，并在次年正式晋升为市场部主管。
+                </p>
+                <div class="venture-outcomes">
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v2o1n">3w+ 真人</span>
+                    <span class="oc-txt" data-i18n="ventures.v2o1t">高转化现象级活动</span>
+                  </div>
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v2o2n">次年升主管</span>
+                    <span class="oc-txt" data-i18n="ventures.v2o2t">运营到市场全面打通</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="concentric-frame tilt-card venture-card scroll-reveal" data-tilt-max="8" data-delay="0.2">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="venture-inner">
+              <div class="venture-visual visual-ai">
+                <div class="visual-grid-lines" aria-hidden="true"></div>
+                <span class="venture-era-pill" data-i18n="ventures.v3era">2026 – 至今 · 重新出发</span>
+                <div class="visual-metric">
+                  <span class="vm-label">NEXT CHAPTER</span>
+                  <span class="vm-val">AI Indie Studio</span>
+                </div>
+              </div>
+              <div class="venture-body">
+                <div class="venture-kicker" data-i18n="ventures.v3k">Gap 探索与 AI 商业化实践</div>
+                <h3 data-i18n="ventures.v3t">告别盲目博弈，用 AI 探索小而美的可持续生意</h3>
+                <p data-i18n="ventures.v3d">
+                  在完成人生大事与沉淀市场风控教训后，选择不急着回到传统职场格子间，而是全身心投入 AI 工具链、内容工作流与独立商业变现——把过去练出来的市场嗅觉，嫁接到新一代 AI 生产力之上。
+                </p>
+                <div class="venture-outcomes">
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v3o1n">AI 赋能</span>
+                    <span class="oc-txt" data-i18n="ventures.v3o1t">自动化工作流与产品</span>
+                  </div>
+                  <div class="outcome-chip">
+                    <span class="oc-num" data-i18n="ventures.v3o2n">自由主理</span>
+                    <span class="oc-txt" data-i18n="ventures.v3o2t">重现金流与真实价值</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. EXPERIENCE: 人生轨迹 (beUI Interactive Timeline + 详情联动)
+         ===================================================================== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <span class="section-eyebrow">04 / MY JOURNEY</span>
+          <h2 class="section-title" data-i18n="exp.title">这几年的折腾与成长</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">左右拖动卡片、滑动触控板或点选年份胶囊，看看我一路走来的真实脚印。</p>
+        </div>
+
+        <div class="timeline-year-pills scroll-reveal" id="timelinePills" role="tablist" aria-label="年份切换">
+          <button type="button" role="tab" class="year-pill active" aria-selected="true" data-index="0" data-i18n="exp.p0">2026 · 拥抱 AI</button>
+          <button type="button" role="tab" class="year-pill" aria-selected="false" data-index="1" data-i18n="exp.p1">2025 · 结婚与学费</button>
+          <button type="button" role="tab" class="year-pill" aria-selected="false" data-index="2" data-i18n="exp.p2">2024 · web3.pro COO</button>
+          <button type="button" role="tab" class="year-pill" aria-selected="false" data-index="3" data-i18n="exp.p3">2022–23 · 币小白主管</button>
+          <button type="button" role="tab" class="year-pill" aria-selected="false" data-index="4" data-i18n="exp.p4">2020–21 · 毕业与转弯</button>
+        </div>
+
+        <div class="beui-timeline-stage scroll-reveal" id="beuiTimeline" tabindex="0" aria-label="交互式个人经历时间轴，可使用左右方向键切换节点">
+          <div class="tl-years-layer" id="tlYearsLayer" aria-hidden="true"></div>
+          <svg class="tl-cables-svg" id="tlCablesSvg" aria-hidden="true" fill="none" stroke-width="1"></svg>
+          <div class="tl-playhead" aria-hidden="true"></div>
+          <div class="tl-ticks-layer" id="tlTicksLayer" aria-hidden="true"></div>
+          <ul class="tl-cards-track" id="tlCardsTrack"></ul>
+        </div>
+
+        <div class="concentric-card tl-detail-spotlight scroll-reveal" id="tlDetailSpotlight" aria-live="polite">
+          <div class="concentric-inner tl-detail-inner">
+            <div class="tl-detail-meta">
+              <span class="tl-detail-period" id="tlDetailPeriod">2026 – 至今</span>
+              <span class="tl-detail-tag" id="tlDetailTag">AI EXPLORATION</span>
+            </div>
+            <div class="tl-detail-main">
+              <h3 id="tlDetailTitle">自由探索期 · 专注用 AI 开启新事业</h3>
+              <p class="tl-detail-org" id="tlDetailOrg">Independent Builder · 独立商业探索</p>
+              <p class="tl-detail-desc" id="tlDetailDesc"></p>
+              <ul class="tl-detail-highlights" id="tlDetailHighlights"></ul>
+            </div>
+            <div class="tl-detail-nav">
+              <button type="button" class="icon-pill-btn press" id="tlPrevBtn" aria-label="Previous / 上一阶段" title="Previous">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <span class="tl-counter mono-nums" id="tlCounter">01 / 05</span>
+              <button type="button" class="icon-pill-btn press" id="tlNextBtn" aria-label="Next / 下一阶段" title="Next">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. CONTACT: 轻松真诚的联系区 (支持 Web3Forms/Formspree 真实收信 + 邮箱兜底)
+         ===================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <span class="section-eyebrow">05 / SAY HELLO</span>
+          <h2 class="section-title" data-i18n="contact.title">随时找我聊聊</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">不管是聊 AI 搞钱新点子、项目增长顾问，还是单纯觉得经历投缘想交个朋友，都欢迎随时滴滴。</p>
+        </div>
+
+        <div class="contact-bento">
+          <div class="concentric-card contact-card scroll-reveal" data-delay="0.06">
+            <div class="concentric-inner contact-card-inner">
+              <div class="availability-banner">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="contact.avail">目前在成都 · 线上随时在，线下可约咖啡</span>
+              </div>
+
+              <h3 class="contact-heading" data-i18n="contact.heading">和潘柯宇（Panky）打个招呼</h3>
+              <p class="contact-subtext" data-i18n="contact.subtext">
+                没有繁琐的商务套话，直接说事或者随便聊聊都很欢迎。一键复制下方微信或邮箱，加好友时简单备注一下来意就好。
+              </p>
+
+              <div class="direct-channels">
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-label">EMAIL</span>
+                    <span class="channel-value mono-nums" id="emailValue">hi@panky.me</span>
+                  </div>
+                  <div class="click-burst">
+                    <button type="button" class="beui-copy-btn press" data-copy="hi@panky.me" aria-label="Copy Email">
+                      <span class="copy-icon-slot" aria-hidden="true">
+                        <svg class="svg-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                        </svg>
+                        <svg class="svg-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                          <path class="check-path" d="M4.5 12.5l5 5L19.5 7"></path>
+                        </svg>
+                      </span>
+                      <span class="copy-btn-text" data-i18n="contact.copy">复制</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-label" data-i18n="contact.wechatLabel">WECHAT / 微信（加好友备注来意即可）</span>
+                    <span class="channel-value mono-nums">Panky_AI</span>
+                  </div>
+                  <div class="click-burst">
+                    <button type="button" class="beui-copy-btn press" data-copy="Panky_AI" aria-label="Copy WeChat">
+                      <span class="copy-icon-slot" aria-hidden="true">
+                        <svg class="svg-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                        </svg>
+                        <svg class="svg-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                          <path class="check-path" d="M4.5 12.5l5 5L19.5 7"></path>
+                        </svg>
+                      </span>
+                      <span class="copy-btn-text" data-i18n="contact.copy">复制</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-label">BASE</span>
+                    <span class="channel-value" data-i18n="contact.base">中国 · 成都 / 支持远程协作与出差碰面</span>
+                  </div>
+                  <span class="location-tag">UTC+8</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="concentric-card form-card scroll-reveal" data-delay="0.12">
+            <form class="concentric-inner inquiry-form" id="contactForm">
+              <!-- 反垃圾机器人蜜罐字段 (真实访客不可见) -->
+              <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off">
+
+              <div class="form-field-row">
+                <div class="field-group">
+                  <label for="visitorName" data-i18n="form.nameLabel">怎么称呼你 *</label>
+                  <input type="text" id="visitorName" name="name" class="pill-input" data-i18n-placeholder="form.namePh" placeholder="比如：阿杰 / 小林" required>
+                </div>
+                <div class="field-group">
+                  <label for="visitorContact" data-i18n="form.contactLabel">你的微信或邮箱 *</label>
+                  <input type="text" id="visitorContact" name="contact" class="pill-input" data-i18n-placeholder="form.contactPh" placeholder="方便我加你或回信" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label" data-i18n="form.topicLabel">想聊点什么</span>
+                <div class="topic-selector" id="topicSelector" role="radiogroup" aria-label="想聊的话题">
+                  <button type="button" class="topic-chip active press" role="radio" aria-checked="true" data-topic-key="t1" data-i18n="form.t1">AI 搞钱与共创</button>
+                  <button type="button" class="topic-chip press" role="radio" aria-checked="false" data-topic-key="t2" data-i18n="form.t2">增长与运营顾问</button>
+                  <button type="button" class="topic-chip press" role="radio" aria-checked="false" data-topic-key="t3" data-i18n="form.t3">资源对接</button>
+                  <button type="button" class="topic-chip press" role="radio" aria-checked="false" data-topic-key="t4" data-i18n="form.t4">交个朋友闲聊</button>
+                </div>
+                <input type="hidden" id="selectedTopic" name="topic" value="AI 搞钱与共创">
+              </div>
+
+              <div class="field-group">
+                <label for="visitorMessage" data-i18n="form.msgLabel">随便写几句 *</label>
+                <textarea id="visitorMessage" name="message" rows="4" class="area-input" data-i18n-placeholder="form.msgPh" placeholder="说说你在做的事、遇到的卡点，或者想一起折腾的方向..." required></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <div class="click-burst">
+                  <button type="submit" class="primary-pill-btn press" id="submitInquiryBtn">
+                    <span data-i18n="form.submit">发送消息</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="icon-sm" aria-hidden="true">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </button>
+                </div>
+                <span class="response-sla" data-i18n="form.sla">看到都会回，加微信更快</span>
+              </div>
+
+              <div id="formFeedback" class="form-toast" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram sm" aria-hidden="true">P</span>
+        <div>
+          <p class="footer-title" data-i18n="footer.title">潘柯宇 · Panky</p>
+          <p class="footer-copy">© 2026 Panky. Stay curious, build real things.</p>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#hero" data-scroll-to="#hero" data-i18n="footer.top">回到顶部</a>
+        <a href="#about" data-scroll-to="#about" data-i18n="nav.about">关于我</a>
+        <a href="#ventures" data-scroll-to="#ventures" data-i18n="nav.ventures">代表战绩</a>
+        <a href="#experience" data-scroll-to="#experience" data-i18n="nav.experience">人生轨迹</a>
+        <a href="#contact" data-scroll-to="#contact" data-i18n="nav.contact">聊一聊</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- beUI ScrollProgressCircle + ScrollTo -->
+  <button id="backToTop" class="scroll-ring-top press" type="button" aria-label="Back to top / 返回顶部" title="Back to top">
+    <svg class="progress-ring-svg" width="46" height="46" viewBox="0 0 46 46" aria-hidden="true">
+      <circle cx="23" cy="23" r="20" fill="none" stroke="currentColor" stroke-width="2" class="ring-track"></circle>
+      <circle cx="23" cy="23" r="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="ring-fill" id="scrollRingCircle"></circle>
+    </svg>
+    <svg class="ring-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <span id="srAnnouncer" class="sr-only" aria-live="polite"></span>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
